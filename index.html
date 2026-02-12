@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tactile Data at Scale | RSS 2026 Workshop</title>
-  <meta name="description" content="Tactile Data at Scale: Infrastructure, Standards, and Interoperability for Robot Touch. A workshop at RSS 2026 in Sydney, Australia.">
-  <meta name="keywords" content="tactile sensing, robotics, RSS 2026, workshop, tactile data, robot touch, haptics, manipulation">
+  <title>SimTouch | RSS 2026 Workshop</title>
+  <meta name="description" content="SimTouch: Sim-to-Real Transfer for Contact-Rich Robotics. A workshop at RSS 2026 in Sydney, Australia.">
+  <meta name="keywords" content="tactile sensing, robotics, RSS 2026, workshop, sim-to-real, contact-rich, robot touch, haptics, manipulation, tactile simulation">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Tactile Data at Scale | RSS 2026 Workshop">
-  <meta property="og:description" content="Infrastructure, Standards, and Interoperability for Robot Touch. RSS 2026, Sydney, Australia.">
+  <meta property="og:title" content="SimTouch | RSS 2026 Workshop">
+  <meta property="og:description" content="Sim-to-Real Transfer for Contact-Rich Robotics. RSS 2026, Sydney, Australia.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tactile-data-rss.github.io">
-  <meta property="og:image" content="https://tactile-data-rss.github.io/assets/og-image.png">
+  <meta property="og:url" content="https://simtouch-rss.github.io">
+  <meta property="og:image" content="https://simtouch-rss.github.io/assets/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tactile Data at Scale | RSS 2026 Workshop">
-  <meta name="twitter:description" content="Infrastructure, Standards, and Interoperability for Robot Touch. RSS 2026, Sydney.">
+  <meta name="twitter:title" content="SimTouch | RSS 2026 Workshop">
+  <meta name="twitter:description" content="Sim-to-Real Transfer for Contact-Rich Robotics. RSS 2026, Sydney.">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
           <circle cx="12" cy="12" r="7" stroke-dasharray="3 3"/>
           <circle cx="12" cy="12" r="11" stroke-dasharray="2 4"/>
         </svg>
-        <span>TDS @ RSS 2026</span>
+        <span>SimTouch @ RSS 2026</span>
       </a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -59,11 +59,10 @@
     <div class="hero-content">
       <div class="hero-badge">RSS 2026 Workshop &middot; Sydney, Australia</div>
       <h1 class="hero-title">
-        Tactile Data<br>
-        <span class="hero-title-accent">at Scale</span>
+        Sim<span class="hero-title-accent">Touch</span>
       </h1>
       <p class="hero-subtitle">
-        Infrastructure, Standards, and Interoperability for Robot Touch
+        Sim-to-Real Transfer for Contact-Rich Robotics
       </p>
       <div class="hero-meta">
         <div class="hero-meta-item">
@@ -103,7 +102,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
           </div>
           <h3>The Problem</h3>
-          <p>Tactile sensing hardware has made remarkable progress&mdash;Digit 360 captures 8.3M taxels, XELA uSkin measures sub-gram 3-axis forces, and recent work demonstrates cross-sensor transfer learning. Yet every robotics team building tactile intelligence starts from scratch. Without a standard data format, shared benchmarks, or interoperable pipelines, collaboration is nearly impossible.</p>
+          <p>Tactile simulation has advanced rapidly&mdash;TACTO, Taxim, and TacSL render realistic contact signals, while foundation models (SPARSH, T3) demonstrate cross-sensor representation learning. Yet transferring tactile policies to real hardware remains unreliable for precision tasks. The sim-to-real gap for contact is harder than for vision: contact physics are discontinuous, sensor responses vary across units, and tasks where touch matters most involve complex multi-point contact that simulators struggle to capture.</p>
         </div>
 
         <div class="overview-card">
@@ -111,7 +110,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
           </div>
           <h3>The Opportunity</h3>
-          <p>The humanoid robotics boom creates urgent demand for tactile manipulation capabilities. Companies like Figure AI and Tesla are integrating tactile sensors into production robots but lack the data infrastructure to train policies at scale. Foundation models for touch (Meta's SPARSH, MIT's T3) are emerging, yet they train on fragmented datasets with incompatible formats.</p>
+          <p>Despite progress in tactile simulation and representation learning, there is no systematic understanding of where sim-to-real transfer succeeds, where it fails, and why. Meanwhile, contact-rich tasks&mdash;from precision assembly to dexterous humanoid manipulation&mdash;are emerging as a key bottleneck in real-world deployment, creating research urgency around reliable transfer methods.</p>
         </div>
 
         <div class="overview-card">
@@ -119,7 +118,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
           </div>
           <h3>This Workshop</h3>
-          <p><strong>"Tactile Data at Scale"</strong> brings together sensor designers, ML researchers, and robotics operators to address the missing infrastructure layer. We will produce a community roadmap for tactile data standardization&mdash;covering formats, benchmarks, and open-source tools. This is the first RSS workshop dedicated to tactile data infrastructure.</p>
+          <p><strong>"SimTouch"</strong> brings together tactile simulation researchers, sensor designers, and robotics practitioners to map where sim-to-real works today, where it breaks down, and what the community needs to build next. This is the first RSS workshop dedicated to sim-to-real tactile transfer, complementing the long-running ViTac workshop series by addressing the simulation-to-deployment pipeline end-to-end.</p>
         </div>
       </div>
 
@@ -129,22 +128,22 @@
           <div class="outcome-item">
             <span class="outcome-number">01</span>
             <div>
-              <strong>Data Format Specification</strong>
-              <p>A community-authored tactile data format specification</p>
+              <strong>Sim-to-Real Gap Analysis</strong>
+              <p>A community-authored gap analysis across sensor modalities</p>
             </div>
           </div>
           <div class="outcome-item">
             <span class="outcome-number">02</span>
             <div>
               <strong>Benchmark Protocol</strong>
-              <p>A benchmark protocol white paper for cross-sensor evaluation</p>
+              <p>A benchmark protocol for tactile policy evaluation on precision tasks</p>
             </div>
           </div>
           <div class="outcome-item">
             <span class="outcome-number">03</span>
             <div>
-              <strong>Community Connections</strong>
-              <p>Bridges between sensor manufacturers and ML researchers to seed open-source tool development</p>
+              <strong>Open Challenge Proposal</strong>
+              <p>An open challenge proposal for contact-rich assembly benchmarks</p>
             </div>
           </div>
         </div>
@@ -173,31 +172,31 @@
       <div class="topics-grid">
         <div class="topics-column">
           <h3 class="topics-column-title">Panel Discussion</h3>
+          <p class="topics-panel-subtitle">"What Does Sim-to-Real Transfer Need for Sub-Millimeter Precision?"</p>
           <ul class="topics-list">
-            <li>What would a universal tactile data format look like? What can we learn from ImageNet, COCO, and ROS sensor_msgs?</li>
-            <li>How do we benchmark tactile sensors fairly across modalities (vision-based vs. force/torque vs. capacitive)?</li>
-            <li>What data infrastructure gaps prevent tactile foundation models from scaling?</li>
+            <li>Where do current tactile simulators (TACTO, TacSL, Taxim) break down for precision tasks? What contact phenomena are we still missing?</li>
+            <li>How do we handle sensor-to-sensor variation&mdash;can a policy trained on simulated DIGIT deploy on a real GelSight, or even across units of the same sensor?</li>
+            <li>What role do foundation models (SPARSH, T3) play in bridging the sim-to-real gap vs. training task-specific policies from scratch?</li>
           </ul>
         </div>
 
         <div class="topics-column">
           <h3 class="topics-column-title">Breakout Themes</h3>
           <ul class="topics-list">
-            <li>Sim-to-real for touch: Bridging TACTO, Taxim, TacSL, and real-world deployment</li>
-            <li>Cross-sensor representation learning: Train on DIGIT, deploy on GelSight?</li>
-            <li>Tactile data for humanoid dexterity: Contact-rich tasks requiring tactile feedback vs. vision alone</li>
-            <li>Hardware limitations: What prevents optical sensors from scaling to full humanoid hands?</li>
-            <li>Open-source tools and community governance</li>
+            <li>Sim-to-real gap analysis: Systematic comparison of what transfers and what doesn't across sensor modalities and task types</li>
+            <li>Tactile manipulation for precision assembly: Connector insertion, deformable object handling, cable routing</li>
+            <li>Cross-sensor generalization in deployment: Training on one sensor, deploying on another</li>
+            <li>From lab demo to production: Calibration, robustness, and failure recovery for tactile policies</li>
+            <li>Open-source simulation tools and benchmarks for sim-to-real tactile transfer</li>
           </ul>
         </div>
 
         <div class="topics-column">
           <h3 class="topics-column-title">Additional Topics</h3>
           <ul class="topics-list">
-            <li>Multimodal tactile-vision-language integration</li>
-            <li>Scaling laws for tactile learning</li>
-            <li>Performance evaluation frameworks for vision-based tactile sensors</li>
-            <li>Cross-sensor transfer learning and generalization</li>
+            <li>Domain randomization and adaptation strategies specific to contact/tactile signals</li>
+            <li>Scaling laws for tactile policy learning: how much sim data is enough?</li>
+            <li>Multimodal vision-tactile policy architectures for dexterous manipulation</li>
           </ul>
         </div>
       </div>
@@ -221,7 +220,7 @@
           <div class="speaker-info">
             <h4>Alexander Schmitz</h4>
             <span class="speaker-role">CEO, XELA Robotics</span>
-            <p class="speaker-talk">"Deploying Tactile Intelligence in Industrial Automation and Humanoids"</p>
+            <p class="speaker-talk">"Deploying Tactile Sensing in Industrial Automation: What Sim-to-Real Misses"</p>
             <span class="speaker-badge speaker-badge--confirmed">Confirmed &middot; In Person</span>
           </div>
         </div>
@@ -233,7 +232,7 @@
           <div class="speaker-info">
             <h4>Heba Khamis</h4>
             <span class="speaker-role">CEO, Contactile</span>
-            <p class="speaker-talk">"Tactile Sensing from Warehouse Fulfillment to Space Exploration"</p>
+            <p class="speaker-talk">"Tactile Feedback for Precision Grasping: From Warehouse Fulfillment to Electronics Assembly"</p>
             <span class="speaker-badge speaker-badge--confirmed">Confirmed &middot; In Person</span>
           </div>
         </div>
@@ -243,12 +242,12 @@
       <div class="speakers-grid">
         <div class="speaker-card">
           <div class="speaker-photo">
-            <div class="speaker-photo-placeholder">SL</div>
+            <div class="speaker-photo-placeholder">RC</div>
           </div>
           <div class="speaker-info">
-            <h4>Shan Luo</h4>
-            <span class="speaker-role">King's College London &middot; ViTac Workshop Organizer</span>
-            <p class="speaker-talk">"Benchmarking and Evaluation Frameworks for Tactile Sensors"</p>
+            <h4>Roberto Calandra</h4>
+            <span class="speaker-role">TU Dresden &middot; Ex-Meta FAIR &middot; DIGIT/SPARSH Creator</span>
+            <p class="speaker-talk">"From DIGIT to SPARSH: Bridging Simulated and Real Tactile Representations"</p>
             <span class="speaker-badge speaker-badge--tentative">Tentative &middot; In Person</span>
           </div>
         </div>
@@ -267,12 +266,12 @@
 
         <div class="speaker-card">
           <div class="speaker-photo">
-            <div class="speaker-photo-placeholder">RC</div>
+            <div class="speaker-photo-placeholder">SL</div>
           </div>
           <div class="speaker-info">
-            <h4>Roberto Calandra</h4>
-            <span class="speaker-role">TU Dresden &middot; Ex-Meta FAIR &middot; DIGIT/SPARSH Creator</span>
-            <p class="speaker-talk">"From DIGIT to SPARSH: Building the Tactile AI Stack"</p>
+            <h4>Shan Luo</h4>
+            <span class="speaker-role">King's College London &middot; ViTac Workshop Organizer</span>
+            <p class="speaker-talk">"Benchmarking Sim-to-Real Transfer Across Tactile Sensor Modalities"</p>
             <span class="speaker-badge speaker-badge--tentative">Tentative &middot; In Person</span>
           </div>
         </div>
@@ -286,6 +285,21 @@
             <span class="speaker-role">NYU &middot; ReSkin/AnySkin Creator</span>
             <p class="speaker-talk">"Cross-Sensor Generalization for Contact-Rich Manipulation"</p>
             <span class="speaker-badge speaker-badge--tentative">Tentative &middot; In Person</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="speakers-status">Under Consideration</h3>
+      <div class="speakers-grid">
+        <div class="speaker-card">
+          <div class="speaker-photo">
+            <div class="speaker-photo-placeholder">YN</div>
+          </div>
+          <div class="speaker-info">
+            <h4>Yashraj Narang</h4>
+            <span class="speaker-role">NVIDIA &middot; Isaac Sim/TacSL</span>
+            <p class="speaker-talk">"Tactile Simulation at Scale: What's Possible and What's Next"</p>
+            <span class="speaker-badge speaker-badge--tentative">Under Consideration</span>
           </div>
         </div>
 
@@ -347,7 +361,7 @@
               <td class="schedule-time">10:00 &ndash; 10:30</td>
               <td>
                 <strong>Panel Discussion</strong> <span class="schedule-tag">30 min</span>
-                <span class="schedule-detail">"What Would a Universal Tactile Data Format Look Like?"<br>Panelists: Invited speakers + industry sponsors (GelSight, XELA)</span>
+                <span class="schedule-detail">"What Does Sim-to-Real Transfer Need for Sub-Millimeter Precision?"<br>Panelists: Invited speakers + industry sponsors (GelSight, XELA)</span>
               </td>
             </tr>
             <tr class="schedule-break">
@@ -375,7 +389,7 @@
               <td class="schedule-time">11:20 &ndash; 11:50</td>
               <td>
                 <strong>Breakout Discussion Groups</strong> <span class="schedule-tag">30 min</span>
-                <span class="schedule-detail">Drafting community roadmap: data formats, benchmarks, open-source tools, sim-to-real</span>
+                <span class="schedule-detail">Sim-to-real gap analysis, precision assembly, cross-sensor generalization, open-source tools</span>
               </td>
             </tr>
             <tr>
@@ -413,13 +427,13 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8"/></svg>
             <h3>Spotlight Talks</h3>
           </div>
-          <p>Two 10-minute talk slots are reserved for early-career researchers, selected from open submissions. Present your latest work on tactile sensing, data infrastructure, or cross-sensor learning.</p>
+          <p>Two 10-minute talk slots are reserved for early-career researchers, selected from open submissions. Present your latest work on sim-to-real tactile transfer, contact-rich manipulation, or cross-sensor learning.</p>
           <ul class="cfp-details">
             <li>10-minute presentation + Q&A</li>
             <li>Open to early-career researchers</li>
             <li>2 slots available</li>
           </ul>
-          <a href="mailto:michelle@forcefieldhq.com?subject=TDS%20RSS%202026%20-%20Spotlight%20Talk%20Submission" class="btn btn-primary btn-block">Submit a Spotlight Talk</a>
+          <a href="mailto:michelle@forcefieldhq.com?subject=SimTouch%20RSS%202026%20-%20Spotlight%20Talk%20Submission" class="btn btn-primary btn-block">Submit a Spotlight Talk</a>
         </div>
 
         <div class="cfp-card">
@@ -433,7 +447,7 @@
             <li>Interact with hardware demos</li>
             <li>8&ndash;10 posters accepted</li>
           </ul>
-          <a href="mailto:michelle@forcefieldhq.com?subject=TDS%20RSS%202026%20-%20Poster%20Submission" class="btn btn-primary btn-block">Submit a Poster</a>
+          <a href="mailto:michelle@forcefieldhq.com?subject=SimTouch%20RSS%202026%20-%20Poster%20Submission" class="btn btn-primary btn-block">Submit a Poster</a>
         </div>
       </div>
 
@@ -454,22 +468,22 @@
       <div class="organizers-grid">
         <div class="organizer-card">
           <div class="organizer-photo">
+            <div class="organizer-photo-placeholder">YN</div>
+          </div>
+          <h4>Yuri Nazarovs</h4>
+          <span class="organizer-role">Co-founder, ForceField</span>
+          <span class="organizer-affiliation">UWisconsin</span>
+          <a href="mailto:nazarovs@wisc.edu" class="organizer-email">nazarovs@wisc.edu</a>
+        </div>
+
+        <div class="organizer-card">
+          <div class="organizer-photo">
             <div class="organizer-photo-placeholder">MS</div>
           </div>
           <h4>Michelle Sun</h4>
           <span class="organizer-role">Co-founder, ForceField</span>
           <span class="organizer-affiliation">UChicago &middot; MIT CSAIL</span>
           <a href="mailto:michelle@forcefieldhq.com" class="organizer-email">michelle@forcefieldhq.com</a>
-        </div>
-
-        <div class="organizer-card">
-          <div class="organizer-photo">
-            <div class="organizer-photo-placeholder">YN</div>
-          </div>
-          <h4>Yuri Nazarovs</h4>
-          <span class="organizer-role">Co-founder, ForceField</span>
-          <span class="organizer-affiliation">UWisconsin</span>
-          <a href="mailto:yuri@forcefieldhq.com" class="organizer-email">yuri@forcefieldhq.com</a>
         </div>
 
         <div class="organizer-card organizer-card--tbd">
@@ -519,7 +533,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>Tactile Data at Scale &middot; RSS 2026 &middot; Sydney, Australia</p>
+        <p>SimTouch &middot; RSS 2026 &middot; Sydney, Australia</p>
       </div>
     </div>
   </footer>
